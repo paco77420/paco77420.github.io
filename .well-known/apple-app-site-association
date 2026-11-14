@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["FB5U629X6R.com.r2d2productions.matosr2d2"],
+        "components": [
+          { "/": "/m/*", "comment": "Fiche d'un objet Matos R2D2 (pastille NFC)" }
+        ]
+      }
+    ]
+  }
+}
