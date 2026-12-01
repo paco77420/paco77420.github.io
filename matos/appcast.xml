@@ -4,6 +4,14 @@
         <title>MatosR2D2</title>
         <item>
             <title>1.0</title>
+            <pubDate>Tue, 01 Dec 2026 14:50:05 +0100</pubDate>
+            <sparkle:version>202612011447</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://paco77420.github.io/matos/MatosR2D2-202612011447.zip" length="11994213" type="application/octet-stream" sparkle:edSignature="vAznST55/Gy92dENMZH3FJCeF/xSvoV3suvQjXLBz2utKeKK3HlTol8TCSNXQGa4nLWJURzIoTcQ/Uar3kSTCA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Tue, 01 Dec 2026 13:41:25 +0100</pubDate>
             <sparkle:version>202612011339</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
