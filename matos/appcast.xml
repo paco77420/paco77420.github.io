@@ -4,6 +4,14 @@
         <title>MatosR2D2</title>
         <item>
             <title>1.0</title>
+            <pubDate>Tue, 01 Dec 2026 15:31:32 +0100</pubDate>
+            <sparkle:version>202612011529</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://paco77420.github.io/matos/MatosR2D2-202612011529.zip" length="11998165" type="application/octet-stream" sparkle:edSignature="NotUggZBr1L97cTeP0yvI92IebBH5qTV/FE56LmOWfGpD2GrKcFNq6pLLOUnVvC8Mr61pIuYSzqOGKXnjTSACQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Tue, 01 Dec 2026 14:50:05 +0100</pubDate>
             <sparkle:version>202612011447</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://paco77420.github.io/matos/MatosR2D2-202612011339.zip" length="11949293" type="application/octet-stream" sparkle:edSignature="0watTFzgtZMrxlL6BBmUkA//coAO6P1wu4eyWDsyfBckMAhCWT1kYYUw21OihLNrZjzEqn6QjiwNqaj1M9wGAA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 01 Dec 2026 13:35:58 +0100</pubDate>
-            <sparkle:version>202612011334</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://paco77420.github.io/matos/MatosR2D2-202612011334.zip" length="11949298" type="application/octet-stream" sparkle:edSignature="IqqtjdzypP+MCJrgsyGnMc3RflgWPokdQOQjt90HZ3MRHeGH7xcMWGJJNpKbL/PF4aWS224IdB+Dy/pg7fFKAQ=="/>
         </item>
     </channel>
 </rss>
