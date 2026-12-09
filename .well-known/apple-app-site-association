@@ -6,6 +6,12 @@
         "components": [
           { "/": "/m/*", "comment": "Fiche d'un objet Matos R2D2 (pastille NFC)" }
         ]
+      },
+      {
+        "appIDs": ["FB5U629X6R.com.r2d2productions.pokerclock"],
+        "components": [
+          { "/": "/pc/*", "comment": "Clock de tournoi partagée Poker Clock (charge dans le fragment)" }
+        ]
       }
     ]
   }
