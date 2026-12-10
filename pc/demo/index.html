@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Demo tournament clock</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#0b1a2e;color:#fff;font-family:"Helvetica Neue",Arial,sans-serif}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2vh;padding:4vh 4vw;text-align:center}
+.level{font-weight:800;font-size:7vh;letter-spacing:.06em;color:#f6b91a}
+.timer{font-weight:800;font-size:30vh;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.row{font-weight:700;font-size:5.5vh}
+.row span{color:#9fb4d0;font-size:3.6vh;letter-spacing:.08em;margin-right:2vw}
+.note{position:fixed;bottom:1.5vh;left:0;right:0;color:#5d7391;font-size:1.8vh}
+</style>
+</head>
+<body>
+<main>
+  <div class="level" id="level">LEVEL 7</div>
+  <div class="timer" id="timer">15:00</div>
+  <div class="row" id="r1"><span id="l1">BLINDS</span><b id="blinds">400/800 ANTE 800</b></div>
+  <div class="row" id="r2"><span>NEXT</span><b id="next">LEVEL 8 · 500/1000 ANTE 1000</b></div>
+  <div class="row"><span>NEXT BREAK IN</span><b id="brk">47:00</b></div>
+</main>
+<p class="note">Demo clock for testing Paco's Clock — not a real tournament.</p>
+<script>
+// 15-minute levels, a 10-minute break after level 9, then it starts over.
+const levels=[[400,800],[500,1000],[600,1200]];const LEN=15*60,BRK=10*60;
+const cycle=3*LEN+BRK;const t0=Date.now();
+// Starts with 13:00 left in level 7 ; ?at=<seconds into the cycle> jumps elsewhere.
+const start=Number(new URLSearchParams(location.search).get("at"))||120;
+const mmss=s=>{s=Math.max(0,Math.ceil(s));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+function tick(){
+  const e=((Date.now()-t0)/1000+start)%cycle;
+  const $=id=>document.getElementById(id);
+  if(e<3*LEN){
+    const i=Math.floor(e/LEN),[sb,bb]=levels[i],nx=levels[i+1];
+    $("level").textContent="LEVEL "+(7+i);
+    $("timer").textContent=mmss(LEN-(e%LEN));
+    $("blinds").textContent=sb+"/"+bb+" ANTE "+bb;
+    $("next").textContent=nx?"LEVEL "+(8+i)+" · "+nx[0]+"/"+nx[1]+" ANTE "+nx[1]:"BREAK";
+    $("r2").style.display="";$("l1").textContent="BLINDS";
+    $("brk").parentElement.style.visibility="visible";
+    $("brk").textContent=mmss(3*LEN-e);
+  }else{
+    $("level").textContent="BREAK";
+    $("timer").textContent=mmss(cycle-e);
+    $("l1").textContent="NEXT";
+    $("blinds").textContent="LEVEL 10 · 700/1400 ANTE 1400";
+    $("r2").style.display="none";
+    $("brk").parentElement.style.visibility="hidden";
+  }
+}
+tick();setInterval(tick,250);
+</script>
+</body>
+</html>
